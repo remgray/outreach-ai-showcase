@@ -80,8 +80,9 @@ export default function OnLinkedInPage() {
                   height="14"
                   viewBox="0 0 24 24"
                   fill="currentColor"
+                  aria-hidden="true"
                 >
-                  <path d="M12 0l1.547 4.953L18.5 6.5l-4.953 1.547L12 13l-1.547-4.953L5.5 6.5l4.953-1.547z" />
+                  <path d="M12 2 L13.8 9 L21 11 L13.8 13 L12 22 L10.2 13 L3 11 L10.2 9 Z" />
                 </svg>
                 Draft with AI
               </button>

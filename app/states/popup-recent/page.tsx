@@ -51,11 +51,23 @@ export default function PopupRecentPage() {
           <div className="flex items-center justify-between border-b border-zinc-200 bg-white px-4 py-2.5 text-xs font-medium">
             <span className="text-zinc-500">04 recent</span>
             <button className="inline-flex items-center gap-1 rounded-md bg-indigo-500 px-2.5 py-1 font-semibold text-white shadow-sm transition hover:bg-indigo-600">
-              <span className="text-base leading-none">+</span> New draft
+              <svg
+                width="11"
+                height="11"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="3"
+                strokeLinecap="round"
+              >
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              New draft
             </button>
           </div>
 
-          <ul className="flex-1 overflow-y-auto p-3 space-y-2">
+          <ul className="no-scrollbar flex-1 overflow-y-auto p-3 space-y-2">
             {drafts.map((d) => (
               <li
                 key={d.name}

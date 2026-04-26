@@ -102,7 +102,7 @@ export default function DrawerGeneratingPage() {
               28 / ~80 tokens
             </div>
           </div>
-          <div className="flex-1 overflow-y-auto px-5 py-4">
+          <div className="no-scrollbar flex-1 overflow-y-auto px-5 py-4">
             <p className="text-sm leading-relaxed text-zinc-800">
               Hi Maya — your post on shrinking onboarding to 4 days really
               stuck with me. We&rsquo;re running a similar experiment at our

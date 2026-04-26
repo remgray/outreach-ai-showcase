@@ -43,7 +43,7 @@ export default function DrawerResultPage() {
             </div>
           </div>
 
-          <div className="flex-1 overflow-y-auto px-5 py-4">
+          <div className="no-scrollbar flex-1 overflow-y-auto px-5 py-4">
             <textarea
               defaultValue={`Hi Maya — your post on shrinking onboarding to 4 days really stuck with me. We're running a similar experiment at our self-serve channel and hit a wall on day 2. Would love to compare notes if you're open to it. Either way, thanks for sharing the details — these write-ups are gold.`}
               className="h-full w-full resize-none rounded-lg border border-zinc-200 bg-white px-3 py-2.5 text-sm leading-relaxed text-zinc-800 focus:border-indigo-300 focus:ring-2 focus:ring-indigo-100 focus:outline-none"

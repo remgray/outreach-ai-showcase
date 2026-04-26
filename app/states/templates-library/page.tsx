@@ -73,8 +73,20 @@ export default function TemplatesLibraryPage() {
                 className="w-full rounded-md border border-zinc-200 bg-white py-1.5 pr-2 pl-7 text-xs text-zinc-700 placeholder:text-zinc-400 focus:outline-none"
               />
             </div>
-            <button className="inline-flex items-center gap-1 rounded-md bg-indigo-500 px-2 py-1.5 text-[11px] font-semibold text-white transition hover:bg-indigo-600">
-              + New
+            <button className="inline-flex items-center gap-1 rounded-md bg-indigo-500 px-2.5 py-1.5 text-[11px] font-semibold text-white transition hover:bg-indigo-600">
+              <svg
+                width="10"
+                height="10"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="3"
+                strokeLinecap="round"
+              >
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+              </svg>
+              New
             </button>
           </div>
 
@@ -96,7 +108,7 @@ export default function TemplatesLibraryPage() {
             </span>
           </div>
 
-          <ul className="flex-1 overflow-y-auto p-3 space-y-2">
+          <ul className="no-scrollbar flex-1 overflow-y-auto p-3 space-y-2">
             {templates.map((t) => (
               <li
                 key={t.title}

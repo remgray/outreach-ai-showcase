@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(99, 102, 241, 0.14), transparent 60%),
+    radial-gradient(900px 500px at 0% 100%, rgba(168, 85, 247, 0.10), transparent 60%),
+    linear-gradient(180deg, #0A0817 0%, #11102A 100%);
+  background-attachment: fixed;
+  color: #F4F4F5;
+  min-height: 100vh;
+  font-feature-settings: "rlig" 1, "calt" 1, "ss01" 1;
+}
